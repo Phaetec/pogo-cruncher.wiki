@@ -1,10 +1,10 @@
-# Installation for Docker (All OS)
+## Installation for Docker (All OS)
 1. Install [Docker](https://www.docker.com/products/overview) for your OS.
     * If you are using Windows, install Docker - not Docker Toolbox.
     * Restart your computer if you're on Windows.
 2. Thats it you're done
 
-# Running the app with Docker
+## Running the app with Docker
 1. Double click `run_docker.bat` (Windows) or `run_docker.sh` (Linux / MAC OSX).
     * Alternatively type into a terminal: `docker run -d -p 8888:8888 -p 5000:5000 phaetec/pogo-cruncher`.
 2. If there is a new release docker will first install it before running. Get a drink and enjoy. :)
