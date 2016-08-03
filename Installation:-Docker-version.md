@@ -2,7 +2,7 @@
 1. Install [Docker](https://www.docker.com/products/overview) for your OS.
     * If you are using Windows, install Docker - not Docker Toolbox.
     * Restart your computer if you're on Windows.
-2. Download the [cruncher_docker.bat](https://raw.githubusercontent.com/Phaetec/pogo-cruncher/master/cruncher_docker.bat) (on Windows) or the [cruncher_docker.sh](https://raw.githubusercontent.com/Phaetec/pogo-cruncher/master/cruncher_docker.sh) (on Linux / MAC OSX)
+2. Download the [cruncher_docker.bat](https://raw.githubusercontent.com/Phaetec/pogo-cruncher/master/scripts/cruncher_docker.bat) (on Windows) or the [cruncher_docker.sh](https://raw.githubusercontent.com/Phaetec/pogo-cruncher/master/scripts/cruncher_docker.sh) (on Linux / MAC OSX)
     * Just Right Click -> Save File.
 
 ## Running the app with Docker
