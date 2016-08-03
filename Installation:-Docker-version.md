@@ -7,7 +7,7 @@
 
 ## Running the app with Docker
 1. Double click `cruncher_docker.bat` (Windows) or `cruncher_docker.sh` (Linux / MAC OSX).
-    * Alternatively type into a terminal: `docker run -d -p 8888:8888 -p 5000:5000 phaetec/pogo-cruncher`.
+    * Alternatively type into a terminal: ```docker run -d -p 8888:8888 -p 5000:5000 phaetec/pogo-cruncher```.
 2. If there is a new release docker will first install it before running. Get a drink and enjoy. :)
 
 ### Updates
