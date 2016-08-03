@@ -8,3 +8,7 @@
 1. Double click `run_docker.bat` (Windows) or `run_docker.sh` (Linux / MAC OSX).
     * Alternatively type into a terminal: `docker run -d -p 8888:8888 -p 5000:5000 phaetec/pogo-cruncher`.
 2. If there is a new release docker will first install it before running. Get a drink and enjoy. :)
+
+### Updates
+1. If you use the .bat / .sh files the app updates automatically if there are updates.
+2. You can update manually by opening a terminal and executing `docker pull phaetec/pogo-cruncher`
