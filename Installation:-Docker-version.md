@@ -15,4 +15,6 @@
 
 ### Updates
 1. If you use the .bat / .sh files the app updates automatically if there are updates.
-2. You can update manually by opening a terminal and executing `docker pull phaetec/pogo-cruncher`
+2. You can update manually by opening a terminal and executing ```
+docker pull phaetec/pogo-cruncher
+```
