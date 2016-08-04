@@ -5,7 +5,7 @@
 2. Download the [cruncher_docker.bat](https://raw.githubusercontent.com/Phaetec/pogo-cruncher/master/scripts/cruncher_docker.bat) (on Windows) or the [cruncher_docker.sh](https://raw.githubusercontent.com/Phaetec/pogo-cruncher/master/scripts/cruncher_docker.sh) (on Linux / MAC OSX)
     * Just Right Click -> Save File.
 
-## Running the app with Docker
+### Running the app with Docker
 1. Double click `cruncher_docker.bat` (Windows) or `cruncher_docker.sh` (Linux / MAC OSX).
     * Alternatively type into a terminal: 
     ```
