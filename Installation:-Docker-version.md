@@ -12,7 +12,9 @@
     docker run -d -p 8888:8888 -p 5000:5000 phaetec/pogo-cruncher
     ```
     * Leave the `-d` out if you want the tool to close with the terminal window.
-2. If there is a new release docker will first install it before running. Get a drink and enjoy. :)
+    * Open [http://localhost:8888](http://localhost:8888) in your browser.
+
+2. If there is a new release, docker will first install it before running when you click again on the bat-file. Get a drink and enjoy. :)
 
 ### Updates
 1. If you use the .bat / .sh files the app updates automatically if there are updates.
