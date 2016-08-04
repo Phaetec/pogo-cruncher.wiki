@@ -1,4 +1,5 @@
 ## Installation for Docker (All OS)
+0. If you're **not** using Linux / Mac OSX / Windows 10 Pro, Enterprise, Education please refer to the [Python Installation](https://github.com/Phaetec/pogo-cruncher/wiki/Installation:-Precompiled-Version-with-Python).
 1. Install [Docker](https://www.docker.com/products/overview) for your OS.
     * If you are using Windows, install Docker - not Docker Toolbox.
     * Restart your computer if you're on Windows.
