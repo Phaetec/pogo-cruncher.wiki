@@ -12,6 +12,6 @@ If the Docker version does not work for you, you can try this Python version.
 
 # Starting the program
 1. Open a terminal
-2. Enter `cd <Path/to/the/pogo-cruncher>
+2. Enter `cd <Path/to/the/pogo-cruncher>`
 3. Enter `python app.py`
 4. Open the index.html, which is inside the pogo-cruncher directory, with your favorite browser. 
