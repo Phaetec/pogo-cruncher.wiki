@@ -6,7 +6,7 @@ If the Docker version does not work for you, you can try this Python version.
 2. Download the newest [pogo-cruncher release](https://github.com/Phaetec/pogo-cruncher/releases).
 3. Unzip the pogo-cruncher archive.
 4. Open a terminal. (e.g. Powershell for Windows or bash for Linux)
-5. Enter `cd <Path/to/the/pogo-cruncher>
+5. Enter `cd <Path/to/the/pogo-cruncher>`
     * If you use virtual environments, create one now. if you don't, ignore this remark.
 6. Enter `pip install -r requirements.txt`.
 
