@@ -1,6 +1,8 @@
 Welcome to the pogo-cruncher wiki!
 
-To install and use pogo-cruncher refer to the [Installation Guide with Docker](https://github.com/Phaetec/pogo-cruncher/wiki/Installation:-Docker-version).
+For Windows 64 Bit: Take the precompiled .exe Installer.
+
+To install and use pogo-cruncher on all OS refer to the [Installation Guide with Docker](https://github.com/Phaetec/pogo-cruncher/wiki/Installation:-Docker-version).
 
 If you don't want to use Docker or can't (Windows 7/8), then please refer to the [Installation process with Python](https://github.com/Phaetec/pogo-cruncher/wiki/Installation:-Precompiled-Version-with-Python).
 
