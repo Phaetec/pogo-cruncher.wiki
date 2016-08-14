@@ -9,7 +9,7 @@ The process of creating binaries is a little bit complicated. This article tries
    * Then just grab the `Cryptodome` folder inside the `<your-python.pyth>/lib/site-packages` directory
 
 **Preparation:**  
-* Write an installer.cfg for pynsist and put it in the directory of `app.py`. I'll add mine at the end of the article for you to copy; refer to the pynsist documentation if something is unclear.
+* Write an `installer.cfg` for pynsist and put it in the directory of `app.py`. I'll add mine at the end of the article for you to copy; refer to the pynsist documentation if something is unclear.
 * In the same directory create a dir called `pynsist_pkgs`.
    * Put the `Cryptodome` folder inside
    * Also get inside your local (virtualenv?) `site-packages` directory and copy the following folder as well: `pgoapi`, `markupsafe`
