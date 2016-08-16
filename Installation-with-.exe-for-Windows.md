@@ -1,4 +1,4 @@
-Download the .exe for your System from the newest [release](https://github.com/Phaetec/pogo-cruncher/releases).
+Download the .exe for your System from the latest [release](https://github.com/Phaetec/pogo-cruncher/releases).
 
 After the download double click it to isntall. 
 
