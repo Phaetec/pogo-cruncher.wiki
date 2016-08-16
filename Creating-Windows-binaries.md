@@ -14,7 +14,14 @@ The process of creating binaries is a little bit complicated. This article tries
    * Put the `Cryptodome` folder inside
    * Also get inside your local (virtualenv?) `site-packages` directory and copy the following folder as well: `pgoapi`, `markupsafe`
    * Get the `google` folder as well, but don't copy it whole, but just the `protobuf` folder inside. (Solves a whole bunch of problems, trust me)
-* You should now have the following inside `pynsist_pkgs`: `pgoapi`, `markupsafe`, `protobuf`, `Cryptodome`
+* You should now have the following folder structure:
+```
+pynsist_pkgs
+├── Cryptodome
+├── markupsafe
+├── pgoapi
+└── protobuf
+```
 * Use your favorite editor to replace every mention of `google.protobuf` with `protobuf` inside all files contained in `pgoapi` and `protobuf`. (Yes I am serious, no there is no other way)
 * Open up the `pynsist_pkgs/pgoapi/__init__.py` file and comment or remove the following lines:
 ```python
