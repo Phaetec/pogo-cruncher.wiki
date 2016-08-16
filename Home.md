@@ -1,6 +1,6 @@
 Welcome to the pogo-cruncher wiki!
 
-For Windows 64 Bit: Take the precompiled .exe Installer.
+You can install the cruncher on [64-Bit Windows](https://github.com/Phaetec/pogo-cruncher/wiki/Installation-with-.exe-for-Windows) using our .exe.
 
 To install and use pogo-cruncher on all OS refer to the [Installation Guide with Docker](https://github.com/Phaetec/pogo-cruncher/wiki/Installation:-Docker-version).
 
