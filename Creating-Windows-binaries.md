@@ -4,7 +4,7 @@ The process of creating binaries is a little bit complicated. This article tries
 
 **Prerequisites:**
 * [pynsist](https://pypi.python.org/pypi/pynsist)
-* The `pycrotodomex` package compiled on the target system. (32 or 64 Bit Windows)
+* The `pycryptodomex` package compiled on the target system. (32 or 64 Bit Windows)
    * You can install it via pip on a 32 / 64 Bit Windows to get it compiled
    * Then just grab the `Cryptodome` folder inside the `<your-python.pyth>/lib/site-packages` directory
 
